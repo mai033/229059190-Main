@@ -1,9 +1,9 @@
 ﻿import { NgModule }      from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
-import { FormsModule, ReactiveFormsModule  }    from '@angular/forms';
+import { FormsModule, ReactiveFormsModule  } from '@angular/forms';
 import { HttpModule } from '@angular/http';
 import { LocationStrategy, HashLocationStrategy } from '@angular/common';
-import {NgxPaginationModule} from 'ngx-pagination';
+import { NgxPaginationModule } from 'ngx-pagination';
 
 import { CategoryService } from './services/category.service';
 import { BrandService } from './services/brand.service';
@@ -13,7 +13,7 @@ import { CartService } from './services/cart.service';
 import { AccountService } from './services/account.service';
 import { OrderService } from './services/order.service';
 import { SettingService } from './services/setting.service';
-
+import { ThemeService } from './services/theme.service';  
 import { routing } from './app.routing';
 
 import { HomeComponent } from './components/home/home.component';
@@ -35,45 +35,47 @@ import { OrdersDetailComponent } from './components/ordersdetail/ordersdetail.co
 import { AppComponent } from './app.component';
 
 @NgModule({
-    imports: [
-        BrowserModule,
-		FormsModule,
-        ReactiveFormsModule ,
-        HttpModule, 
-		routing,
-        NgxPaginationModule
-    ],
-    declarations: [
-		AppComponent,
-		HomeComponent,
-		MostViewedComponent,
-		BestSellerComponent,
-		CartComponent,
-		LoginComponent,
-		SignUpComponent,
-		CategoryComponent,
-		BrandComponent,
-		ProductDetailComponent,
-		SearchComponent,
-		SuccessComponent,
-        FeaturedComponent,
-        OrdersComponent,
-        ProfileComponent,
-        OrdersDetailComponent
-    ],
-    providers: [
-		CategoryService,
-		BrandService,
-		RestService,
-		BrandService,
-		ProductService,
-		CartService,
-		AccountService,
-		OrderService,
-		SettingService,
-		{provide: LocationStrategy, useClass: HashLocationStrategy}
-    ],
-    bootstrap: [AppComponent]
+  imports: [
+    BrowserModule,
+    FormsModule,
+    ReactiveFormsModule,
+    HttpModule,
+    routing,
+    NgxPaginationModule
+  ],
+  declarations: [
+    AppComponent,
+    HomeComponent,
+    MostViewedComponent,
+    BestSellerComponent,
+    CartComponent,
+    LoginComponent,
+    SignUpComponent,
+    CategoryComponent,
+    BrandComponent,
+    ProductDetailComponent,
+    SearchComponent,
+    SuccessComponent,
+    FeaturedComponent,
+    OrdersComponent,
+    ProfileComponent,
+    OrdersDetailComponent
+  ],
+  providers: [
+    CategoryService,
+    BrandService,
+    RestService,
+    BrandService,
+    ProductService,
+    CartService,
+    AccountService,
+    OrderService,
+    SettingService,
+    ThemeService,  
+    { provide: LocationStrategy, useClass: HashLocationStrategy }
+  ],
+  bootstrap: [AppComponent]
 })
-
 export class AppModule { }
+
+

@@ -19,6 +19,7 @@ var cart_service_1 = require("./services/cart.service");
 var account_service_1 = require("./services/account.service");
 var order_service_1 = require("./services/order.service");
 var setting_service_1 = require("./services/setting.service");
+var theme_service_1 = require("./services/theme.service");
 var app_routing_1 = require("./app.routing");
 var home_component_1 = require("./components/home/home.component");
 var mostviewed_component_1 = require("./components/mostviewed/mostviewed.component");
@@ -79,6 +80,7 @@ AppModule = __decorate([
             account_service_1.AccountService,
             order_service_1.OrderService,
             setting_service_1.SettingService,
+            theme_service_1.ThemeService,
             { provide: common_1.LocationStrategy, useClass: common_1.HashLocationStrategy }
         ],
         bootstrap: [app_component_1.AppComponent]

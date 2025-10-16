@@ -1,5 +1,4 @@
-﻿
-/*************************
+﻿/*************************
 *******Typography******
 **************************/
 @import url(http://fonts.googleapis.com/css?family=Roboto:400,300,400italic,500,700,100);
@@ -1557,7 +1556,7 @@ h2.title {
 }
 
 .breadcrumbs .breadcrumb > li + li:before {
-  content: " ";
+  content: " ";
 }
 
 #cart_items .cart_info {
@@ -2283,6 +2282,8 @@ h2.title {
   color: #363432;
   font-size: 20px;
   font-weight: 700;
+  margin-top: 45px;
+  margin-bottom: 20px
 }
 
 .response-area .media {
@@ -2373,7 +2374,6 @@ h2.title {
   border: 1px solid #F7F7F0;
   color: #ADB2B2;
   font-size: 12px;
-  margin-bottom: 22px;
   padding: 8px;
   width: 100%;
 }
@@ -2522,3 +2522,175 @@ h2.title {
 }
 
 
+
+/* ==========================================================
+   =============== DARK MODE OVERRIDES (APP) ================
+   These rules apply when <html data-theme="dark"> is set
+   ========================================================== */
+
+html[data-theme="dark"] body {
+  background-color: #121212;
+  color: #e8e8e8;
+}
+
+html[data-theme="dark"] a { color: #8ab4f8; }
+html[data-theme="dark"] a:hover,
+html[data-theme="dark"] a:focus { color: #a6c8ff; }
+
+html[data-theme="dark"] .header-middle .container .row {
+  border-bottom-color: #2a2a2a;
+}
+
+html[data-theme="dark"] .shop-menu ul li a,
+html[data-theme="dark"] .mainmenu ul li a,
+html[data-theme="dark"] .panel-body ul li a,
+html[data-theme="dark"] .brands-name .nav-stacked li a,
+html[data-theme="dark"] .product-information p,
+html[data-theme="dark"] .heading p,
+html[data-theme="dark"] .searchform p {
+  color: #d0d0d0;
+}
+
+html[data-theme="dark"] .mainmenu ul li a:hover,
+html[data-theme="dark"] .shop-menu ul li a:hover {
+  color: #fdb45e;
+}
+
+html[data-theme="dark"] #footer { background: #1b1b1b; }
+html[data-theme="dark"] .footer-top .container { border-bottom-color: #2a2a2a; }
+html[data-theme="dark"] .footer-bottom { background: #1a1a1a; }
+html[data-theme="dark"] .footer-bottom p { color: #d0d0d0; }
+
+html[data-theme="dark"] .left-sidebar h2,
+html[data-theme="dark"] h2.title { color: #FE980F; }
+html[data-theme="dark"] .left-sidebar h2:before,
+html[data-theme="dark"] h2.title:before { background: #121212; }
+html[data-theme="dark"] .left-sidebar h2:after,
+html[data-theme="dark"] h2.title:after { border-color: #2a2a2a; }
+
+html[data-theme="dark"] .category-products,
+html[data-theme="dark"] .brands-name,
+html[data-theme="dark"] .well,
+html[data-theme="dark"] .product-information,
+html[data-theme="dark"] .shop-details-tab,
+html[data-theme="dark"] .commnets,
+html[data-theme="dark"] .response-area .media,
+html[data-theme="dark"] #cart_items .cart_info {
+  background-color: #171717;
+  border-color: #2a2a2a;
+  color: #e0e0e0;
+}
+
+html[data-theme="dark"] .category-products .panel,
+html[data-theme="dark"] .category-products .panel-default .panel-heading {
+  background-color: #171717;
+  color: #e0e0e0;
+}
+
+html[data-theme="dark"] .brands-name .nav-stacked li a {
+  background-color: #171717;
+}
+
+html[data-theme="dark"] .shipping { background-color: #1a1a1a; }
+
+html[data-theme="dark"] .search_box input,
+html[data-theme="dark"] .searchform input,
+html[data-theme="dark"] #reviews textarea,
+html[data-theme="dark"] .user_info input,
+html[data-theme="dark"] .user_info select,
+html[data-theme="dark"] .user_info textarea,
+html[data-theme="dark"] .login-form form input,
+html[data-theme="dark"] .signup-form form input {
+  background: #1e1e1e;
+  color: #e8e8e8;
+  border: 1px solid #333333;
+}
+
+html[data-theme="dark"] .pagination li a,
+html[data-theme="dark"] .pagination li span {
+  background-color: #1e1e1e;
+  color: #e0e0e0;
+}
+
+html[data-theme="dark"] .productinfo p { color: #d0d0d0; }
+
+html[data-theme="dark"] #reviews ul li a { color: #d0d0d0; }
+html[data-theme="dark"] #reviews p { color: #d0d0d0; }
+
+html[data-theme="dark"] .breadcrumbs .breadcrumb li a {
+  /* keep brand orange for chips; contrasts well on dark */
+  background: #FE980F;
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .tooltip-inner { background-color: #FE980F; }
+html[data-theme="dark"] .tooltip.top .tooltip-arrow { border-top-color: #FE980F; }
+
+html[data-theme="dark"] .panel-body ul li a:hover,
+html[data-theme="dark"] .choose ul li a:hover,
+html[data-theme="dark"] .brands-name .nav-stacked li a:hover {
+  color: #fdb45e;
+  background: transparent;
+}
+
+html[data-theme="dark"] .video-gallery a img,
+html[data-theme="dark"] .view-product img {
+  border-color: #2a2a2a;
+}
+
+html[data-theme="dark"] .pagination  .active  a,
+html[data-theme="dark"] .pagination  .active  span,
+html[data-theme="dark"] .pagination  .active  a:hover,
+html[data-theme="dark"] .pagination  .active  span:hover,
+html[data-theme="dark"] .pagination  .active  a:focus,
+html[data-theme="dark"] .pagination  .active  span:focus {
+  background-color: #FE980F;
+  border-color: #FE980F;
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .navbar-nav li ul.sub-menu {
+  background: rgba(0,0,0,0.85);
+}
+
+html[data-theme="dark"] .address p,
+html[data-theme="dark"] .heading h3,
+html[data-theme="dark"] .content-404 h1,
+html[data-theme="dark"] .content-404 p,
+html[data-theme="dark"] .contact-info p,
+html[data-theme="dark"] .blog-post-area .single-blog-post p,
+html[data-theme="dark"] .rating-area .tag li span {
+  color: #e0e0e0;
+}
+
+html[data-theme="dark"] #footer .companyinfo h2 { color: #bdbdbd; }
+html[data-theme="dark"] .companyinfo p { color: #bdbdbd; }
+
+html[data-theme="dark"] .total_area ul li {
+  background: #1e1e1e;
+  color: #e0e0e0;
+}
+
+html[data-theme="dark"] .our_partners ul { background: #1b1b1b; }
+
+html[data-theme="dark"] .panel-body ul li a,
+html[data-theme="dark"] .navbar-nav li ul.sub-menu li a { color: #e0e0e0; }
+html[data-theme="dark"] .navbar-nav li ul.sub-menu li a:hover { color: #FDB45E; }
+
+/* Keep brand/orange CTAs consistent across themes */
+html[data-theme="dark"] .btn.btn-primary,
+html[data-theme="dark"] .add-to-cart,
+html[data-theme="dark"] .searchform button,
+html[data-theme="dark"] .get,
+html[data-theme="dark"] .cart_delete a,
+html[data-theme="dark"] .recommended-item-control i,
+html[data-theme="dark"] .item-control i {
+  background: #FE980F;
+  color: #ffffff;
+}
+
+html[data-theme="dark"] body { background: #111 !important; color: #eee !important; }
+
+
+/* Optional: images/overlays remain readable on dark */
+/* html[data-theme="dark"] .product-image-wrapper { border-color: #2a2a2a; } */

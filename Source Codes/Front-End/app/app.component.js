@@ -17,10 +17,11 @@ var category_service_1 = require("./services/category.service");
 var cart_service_1 = require("./services/cart.service");
 var account_service_1 = require("./services/account.service");
 var setting_service_1 = require("./services/setting.service");
+var theme_service_1 = require("./services/theme.service");
 var $ = require("jquery");
 window['$'] = window['jQuery'] = $;
 var AppComponent = (function () {
-    function AppComponent(elementRef, categoryService, brandService, productService, router, cartService, accountService, settingService, title) {
+    function AppComponent(elementRef, categoryService, brandService, productService, router, cartService, accountService, settingService, title, themeService) {
         this.elementRef = elementRef;
         this.categoryService = categoryService;
         this.brandService = brandService;
@@ -30,6 +31,7 @@ var AppComponent = (function () {
         this.accountService = accountService;
         this.settingService = settingService;
         this.title = title;
+        this.themeService = themeService;
         this.categories = {};
         this.brands = {};
         this.cartInfo = cartService.cartInfo;
@@ -58,66 +60,43 @@ var AppComponent = (function () {
         this.router.navigate(['/login']);
     };
     AppComponent.prototype.ngAfterViewInit = function () {
-        // link to css		
-        var css_bootstrap = document.createElement("link");
-        css_bootstrap.type = "text/css";
-        css_bootstrap.href = "./app/assets/css/bootstrap.min.css";
-        css_bootstrap.rel = "stylesheet";
-        this.elementRef.nativeElement.appendChild(css_bootstrap);
-        var css_awesome = document.createElement("link");
-        css_awesome.type = "text/css";
-        css_awesome.href = "./app/assets/css/font-awesome.min.css";
-        css_awesome.rel = "stylesheet";
-        this.elementRef.nativeElement.appendChild(css_awesome);
-        var css_prettyPhoto = document.createElement("link");
-        css_prettyPhoto.type = "text/css";
-        css_prettyPhoto.href = "./app/assets/css/prettyPhoto.css";
-        css_prettyPhoto.rel = "stylesheet";
-        this.elementRef.nativeElement.appendChild(css_prettyPhoto);
-        var css_PriceRange = document.createElement("link");
-        css_PriceRange.type = "text/css";
-        css_PriceRange.href = "./app/assets/css/price-range.css";
-        css_PriceRange.rel = "stylesheet";
-        this.elementRef.nativeElement.appendChild(css_PriceRange);
-        var css_animate = document.createElement("link");
-        css_animate.type = "text/css";
-        css_animate.href = "./app/assets/css/animate.css";
-        css_animate.rel = "stylesheet";
-        this.elementRef.nativeElement.appendChild(css_animate);
-        var css_main = document.createElement("link");
-        css_main.type = "text/css";
-        css_main.href = "./app/assets/css/main.css";
-        css_main.rel = "stylesheet";
-        this.elementRef.nativeElement.appendChild(css_main);
-        var css_responsive = document.createElement("link");
-        css_responsive.type = "text/css";
-        css_responsive.href = "./app/assets/css/responsive.css";
-        css_responsive.rel = "stylesheet";
-        this.elementRef.nativeElement.appendChild(css_responsive);
-        // link to javascript
-        var jquery = document.createElement("script");
-        jquery.type = "text/javascript";
-        jquery.src = "./app/assets/js/jquery.js";
-        this.elementRef.nativeElement.appendChild(jquery);
-        var bootstrap = document.createElement("script");
-        bootstrap.type = "text/javascript";
-        bootstrap.src = "./app/assets/js/bootstrap.min.js";
-        this.elementRef.nativeElement.appendChild(bootstrap);
-        var scrollUp = document.createElement("script");
-        scrollUp.type = "text/javascript";
-        scrollUp.src = "./app/assets/js/jquery.scrollUp.min.js";
-        this.elementRef.nativeElement.appendChild(scrollUp);
-        var priceRange = document.createElement("script");
-        priceRange.type = "text/javascript";
-        priceRange.src = "./app/assets/js/price-range.js";
-        this.elementRef.nativeElement.appendChild(priceRange);
-        var prettyPhoto = document.createElement("script");
-        prettyPhoto.type = "text/javascript";
-        prettyPhoto.src = "./app/assets/js/jquery.prettyPhoto.js";
-        this.elementRef.nativeElement.appendChild(prettyPhoto);
+        var _this = this;
+        var cssFiles = [
+            "./app/assets/css/bootstrap.min.css",
+            "./app/assets/css/font-awesome.min.css",
+            "./app/assets/css/prettyPhoto.css",
+            "./app/assets/css/price-range.css",
+            "./app/assets/css/animate.css",
+            "./app/assets/css/main.css?v=dm1",
+            "./app/assets/css/responsive.css"
+        ];
+        cssFiles.forEach(function (href) {
+            var link = document.createElement("link");
+            link.type = "text/css";
+            link.rel = "stylesheet";
+            link.href = href;
+            document.head.appendChild(link);
+        });
+        var jsFiles = [
+            "./app/assets/js/jquery.js",
+            "./app/assets/js/bootstrap.min.js",
+            "./app/assets/js/jquery.scrollUp.min.js",
+            "./app/assets/js/price-range.js",
+            "./app/assets/js/jquery.prettyPhoto.js"
+        ];
+        jsFiles.forEach(function (src) {
+            var script = document.createElement("script");
+            script.type = "text/javascript";
+            script.src = src;
+            _this.elementRef.nativeElement.appendChild(script);
+        });
+        setTimeout(function () { return _this.themeService.setTheme(_this.themeService.theme); }, 0);
     };
     AppComponent.prototype.search = function () {
         this.router.navigate(['/search', { keyword: this.keyword }]);
+    };
+    AppComponent.prototype.toggleTheme = function () {
+        this.themeService.toggle();
     };
     return AppComponent;
 }());
@@ -136,7 +115,8 @@ AppComponent = __decorate([
         cart_service_1.CartService,
         account_service_1.AccountService,
         setting_service_1.SettingService,
-        platform_browser_1.Title])
+        platform_browser_1.Title,
+        theme_service_1.ThemeService])
 ], AppComponent);
 exports.AppComponent = AppComponent;
 //# sourceMappingURL=app.component.js.map

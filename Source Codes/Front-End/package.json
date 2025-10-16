@@ -1,6 +1,7 @@
 {
   "name": "demosession1",
   "version": "1.0.0",
+  "description": "Angular 2 demo app with Dark Mode tests",
   "repository": {
     "type": "git",
     "url": "https://github.com/cornflourblue/angular2-registration-login-example.git"
@@ -9,7 +10,8 @@
     "start": "live-server --open=.",
     "lite": "lite-server",
     "tsc": "tsc",
-    "tsc:w": "tsc -w"
+    "tsc:w": "tsc -w",
+    "test": "karma start --single-run --no-auto-watch"
   },
   "license": "MIT",
   "dependencies": {
@@ -36,6 +38,14 @@
     "@types/jquery": "^2.0.43",
     "@types/node": "^6.0.46",
     "concurrently": "^3.1.0",
+    "jasmine-core": "^2.99.1",
+    "karma": "^1.7.1",
+    "karma-chrome-launcher": "^2.2.0",
+    "karma-coverage": "^1.1.1",
+    "karma-jasmine": "^1.1.2",
+    "karma-jasmine-html-reporter": "^0.2.2",
+    "karma-typescript": "^5.5.4",
+    "karma-spec-reporter": "^0.0.36",
     "lite-server": "^2.2.2",
     "live-server": "^1.2.2",
     "typescript": "^2.0.3"
