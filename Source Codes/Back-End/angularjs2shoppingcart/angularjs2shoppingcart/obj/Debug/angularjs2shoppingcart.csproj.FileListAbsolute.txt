@@ -1,0 +1,430 @@
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\csc.exe
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\vbc.exe
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\VBCSCompiler.exe
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\angularjs2shoppingcart.dll.config
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\angularjs2shoppingcart.dll
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\angularjs2shoppingcart.pdb
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Antlr3.Runtime.dll
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\EntityFramework.dll
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\EntityFramework.SqlServer.dll
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.AspNet.Identity.Core.dll
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.AspNet.Identity.Owin.dll
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.dll
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Host.SystemWeb.dll
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Cookies.dll
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.dll
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Facebook.dll
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Google.dll
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.OAuth.dll
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Twitter.dll
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Newtonsoft.Json.dll
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Owin.dll
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Helpers.dll
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Mvc.dll
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Optimization.dll
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Razor.dll
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.WebPages.Deployment.dll
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.WebPages.dll
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.WebPages.Razor.dll
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\WebGrease.dll
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Helpers.xml
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Mvc.xml
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Optimization.xml
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Razor.xml
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.WebPages.xml
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.WebPages.Deployment.xml
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.WebPages.Razor.xml
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Antlr3.Runtime.pdb
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Newtonsoft.Json.xml
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\EntityFramework.xml
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\EntityFramework.SqlServer.xml
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.AspNet.Identity.Core.xml
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.AspNet.Identity.Owin.xml
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.xml
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Host.SystemWeb.xml
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.xml
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Facebook.xml
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Cookies.xml
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.OAuth.xml
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Google.xml
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Twitter.xml
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\obj\Debug\angularjs2shoppingcart.dll
+C:\Users\CaoThang's Mac\documents\visual studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\obj\Debug\angularjs2shoppingcart.pdb
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\obj\Debug\angularjs2shoppingcart.csprojResolveAssemblyReference.cache
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\obj\Debug\angularjs2shoppingcart.dll
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\obj\Debug\angularjs2shoppingcart.pdb
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\csc.exe
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\vbc.exe
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\VBCSCompiler.exe
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\angularjs2shoppingcart.dll.config
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\angularjs2shoppingcart.dll
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\angularjs2shoppingcart.pdb
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Antlr3.Runtime.dll
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\EntityFramework.dll
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\EntityFramework.SqlServer.dll
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.AspNet.Identity.Core.dll
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.AspNet.Identity.Owin.dll
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.dll
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Host.SystemWeb.dll
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Cookies.dll
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.dll
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Facebook.dll
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Google.dll
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.OAuth.dll
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Twitter.dll
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Newtonsoft.Json.dll
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Owin.dll
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Helpers.dll
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Mvc.dll
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Optimization.dll
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Razor.dll
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.WebPages.Deployment.dll
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.WebPages.dll
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.WebPages.Razor.dll
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\WebGrease.dll
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Helpers.xml
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Mvc.xml
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Optimization.xml
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Razor.xml
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.WebPages.xml
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.WebPages.Deployment.xml
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.WebPages.Razor.xml
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Antlr3.Runtime.pdb
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Newtonsoft.Json.xml
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\EntityFramework.xml
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\EntityFramework.SqlServer.xml
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.AspNet.Identity.Core.xml
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.AspNet.Identity.Owin.xml
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.xml
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Host.SystemWeb.xml
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.xml
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Facebook.xml
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Cookies.xml
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.OAuth.xml
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Google.xml
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Twitter.xml
+C:\Users\CaoThang-PC\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\BCrypt.Net.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\bin\BCrypt.Net.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\angularjs2shoppingcart\angularjs2shoppingcart\obj\Debug\angularjs2shoppingcart.csprojResolveAssemblyReference.cache
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\csc.exe
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\vbc.exe
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\VBCSCompiler.exe
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\angularjs2shoppingcart.dll.config
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\angularjs2shoppingcart.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\angularjs2shoppingcart.pdb
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\Antlr3.Runtime.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\BCrypt.Net.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\EntityFramework.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\EntityFramework.SqlServer.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.AspNet.Identity.Core.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.AspNet.Identity.Owin.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Host.SystemWeb.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Cookies.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Facebook.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Google.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.OAuth.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Twitter.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\Newtonsoft.Json.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\Owin.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Helpers.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Mvc.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Optimization.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Razor.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.WebPages.Deployment.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.WebPages.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.WebPages.Razor.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\WebGrease.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\BCrypt.Net.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Helpers.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Mvc.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Optimization.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Razor.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.WebPages.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.WebPages.Deployment.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.WebPages.Razor.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\Antlr3.Runtime.pdb
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\Newtonsoft.Json.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\EntityFramework.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\EntityFramework.SqlServer.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.AspNet.Identity.Core.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.AspNet.Identity.Owin.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Host.SystemWeb.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Facebook.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Cookies.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.OAuth.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Google.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Twitter.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\obj\Debug\angularjs2shoppingcart.csprojResolveAssemblyReference.cache
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\obj\Debug\angularjs2shoppingcart.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\angularjs2shoppingcart\angularjs2shoppingcart\obj\Debug\angularjs2shoppingcart.pdb
+C:\Users\CaoThang's Mac\Downloads\Compressed\Thầy Trí\Angular 2 Shopping Cart\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\obj\Debug\angularjs2shoppingcart.dll
+C:\Users\CaoThang's Mac\Downloads\Compressed\Thầy Trí\Angular 2 Shopping Cart\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\obj\Debug\angularjs2shoppingcart.pdb
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\csc.exe
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\System.Collections.Immutable.dll
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\System.Reflection.Metadata.dll
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\vbc.exe
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\VBCSCompiler.exe
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\VBCSCompiler.exe.config
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\angularjs2shoppingcart.dll.config
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\angularjs2shoppingcart.dll
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\angularjs2shoppingcart.pdb
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Antlr3.Runtime.dll
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\BCrypt.Net.dll
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\EntityFramework.dll
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\EntityFramework.SqlServer.dll
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.AspNet.Identity.Core.dll
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.AspNet.Identity.Owin.dll
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.dll
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Host.SystemWeb.dll
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Cookies.dll
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.dll
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Facebook.dll
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Google.dll
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.OAuth.dll
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Twitter.dll
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Web.Infrastructure.dll
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Newtonsoft.Json.dll
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Owin.dll
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Helpers.dll
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Mvc.dll
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Optimization.dll
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Razor.dll
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.WebPages.Deployment.dll
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.WebPages.dll
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.WebPages.Razor.dll
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\WebGrease.dll
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\BCrypt.Net.xml
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Helpers.xml
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Mvc.xml
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Optimization.xml
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Razor.xml
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.WebPages.xml
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.WebPages.Deployment.xml
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.WebPages.Razor.xml
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Antlr3.Runtime.pdb
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Newtonsoft.Json.xml
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\EntityFramework.xml
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\EntityFramework.SqlServer.xml
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.AspNet.Identity.Core.xml
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.AspNet.Identity.Owin.xml
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.xml
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Host.SystemWeb.xml
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.xml
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Facebook.xml
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Cookies.xml
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.OAuth.xml
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Google.xml
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Twitter.xml
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\obj\Debug\angularjs2shoppingcart.csprojResolveAssemblyReference.cache
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\obj\Debug\angularjs2shoppingcart.dll
+C:\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\obj\Debug\angularjs2shoppingcart.pdb
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\csc.exe
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\vbc.exe
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\VBCSCompiler.exe
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\angularjs2shoppingcart.dll.config
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\angularjs2shoppingcart.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\angularjs2shoppingcart.pdb
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Antlr3.Runtime.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\BCrypt.Net.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\EntityFramework.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\EntityFramework.SqlServer.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.AspNet.Identity.Core.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.AspNet.Identity.Owin.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Host.SystemWeb.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Cookies.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Facebook.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Google.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.OAuth.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Twitter.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Newtonsoft.Json.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Owin.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Helpers.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Mvc.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Optimization.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Razor.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.WebPages.Deployment.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.WebPages.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.WebPages.Razor.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\WebGrease.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\BCrypt.Net.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Helpers.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Mvc.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Optimization.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Razor.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.WebPages.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.WebPages.Deployment.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.WebPages.Razor.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Antlr3.Runtime.pdb
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Newtonsoft.Json.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\EntityFramework.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\EntityFramework.SqlServer.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.AspNet.Identity.Core.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.AspNet.Identity.Owin.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Host.SystemWeb.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Facebook.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Cookies.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.OAuth.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Google.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Twitter.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\obj\Debug\angularjs2shoppingcart.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\obj\Debug\angularjs2shoppingcart.pdb
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Insya.Localization.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Insya.Localization.pdb
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\obj\Debug\angularjs2shoppingcart.csprojResolveAssemblyReference.cache
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\obj\Debug\angularjs2shoppingcart.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\obj\Debug\angularjs2shoppingcart.pdb
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\csc.exe
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\System.Collections.Immutable.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\System.Reflection.Metadata.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\vbc.exe
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\VBCSCompiler.exe
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\roslyn\VBCSCompiler.exe.config
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\angularjs2shoppingcart.dll.config
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\angularjs2shoppingcart.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\angularjs2shoppingcart.pdb
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Antlr3.Runtime.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\BCrypt.Net.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\EntityFramework.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\EntityFramework.SqlServer.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Insya.Localization.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.AspNet.Identity.Core.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.AspNet.Identity.Owin.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Host.SystemWeb.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Cookies.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Facebook.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Google.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.OAuth.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Twitter.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Web.Infrastructure.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Newtonsoft.Json.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Owin.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Helpers.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Mvc.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Optimization.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Razor.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.WebPages.Deployment.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.WebPages.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.WebPages.Razor.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\WebGrease.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\BCrypt.Net.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Insya.Localization.pdb
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Helpers.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Mvc.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Optimization.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.Razor.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.WebPages.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.WebPages.Deployment.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\System.Web.WebPages.Razor.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Antlr3.Runtime.pdb
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Newtonsoft.Json.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\EntityFramework.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\EntityFramework.SqlServer.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.AspNet.Identity.Core.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.AspNet.Identity.Owin.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Host.SystemWeb.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Facebook.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Cookies.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.OAuth.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Google.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.Twitter.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart\obj\Debug\angularjs2shoppingcart.csprojResolveAssemblyReference.cache

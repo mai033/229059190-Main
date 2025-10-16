@@ -1,0 +1,81 @@
+﻿
+@{
+    ViewBag.Title = "Add Product";
+    Layout = "~/Areas/Admin/Views/Shared/_LayoutPageAdmin.cshtml";
+}
+@model angularjs2shoppingcart.ViewModel.ProductViewModel
+<section class="content">
+    <div class="row">
+        <!-- left column -->
+        <div class="col-md-6">
+            <!-- general form elements -->
+            <div class="box box-primary">
+                <div class="box-header with-border">
+                    <h3 class="box-title">Add Product</h3>
+                </div>
+                <!-- /.box-header -->
+                <!-- form start -->
+                <form role="form" action="@Url.Action("Add","Product")" method="post" enctype="multipart/form-data">
+                    <div class="box-body">
+                        <div class="form-group">
+                            <label for="exampleInputEmail1">Product</label>
+                            @Html.TextBoxFor(model => model.Product.Name, new { @class = "form-control", id = "exampleInputEmail1", placeholder = "Name", name = "name" })
+                            <h6 class="error" style="color: red;">@Html.ValidationMessageFor(model => model.Product.Name)</h6>
+                        </div>
+                        <div class="form-group">
+                            <label for="exampleInputEmail1">Price</label>
+                            @Html.TextBoxFor(model => model.Product.Price, new { @class = "form-control", id = "exampleInputEmail1", placeholder = "Price", name = "price" })
+                            <h6 class="error" style="color: red;">@Html.ValidationMessageFor(model => model.Product.Price)</h6>
+                        </div>
+                        <div class="form-group">
+                            <label for="exampleInputEmail1">Quantity</label>
+                            @Html.TextBoxFor(model => model.Product.Quantity, new { @class = "form-control", id = "exampleInputEmail1", placeholder = "Quantity", name = "quantity" })
+                            <h6 class="error" style="color: red;">@Html.ValidationMessageFor(model => model.Product.Quantity)</h6>
+                        </div>
+                        <div class="form-group">
+                            <label for="exampleInputEmail1">Description</label>
+                            @Html.TextAreaFor(model => model.Product.Description, new { @id = "editor1", name = "description", rows = "8", cols = "80" })
+                            <h6 class="error" style="color: red;">@Html.ValidationMessageFor(model => model.Product.Description)</h6>
+                        </div>
+                        <div class="form-group">
+                            <label for="exampleInputEmail1">Detail</label>
+                            @Html.TextAreaFor(model => model.Product.Detail, new { @id = "editor1", name = "detail", rows = "5", cols = "80" })
+                            <h6 class="error" style="color: red;">@Html.ValidationMessageFor(model => model.Product.Detail)</h6>
+                        </div>
+                        <div class="form-group">
+                            <label>Category</label>
+                            @Html.DropDownListFor(model => model.Product.CategoryId, Model.Categories, new { @class = "form-control", name = "sltCate" })
+                        </div>
+                        <div class="form-group">
+                            <label>Brand</label>
+                            @Html.DropDownListFor(model => model.Product.BrandId, Model.Brands, new { @class = "form-control", name = "sltBrand" })
+                        </div>
+                        <div class="form-group">
+                            <label for="exampleInputFile">Photo</label>
+                            <input type="file" id="exampleInputFile" name="image">
+                            <h6 class="error" style="color: red;">@ViewBag.Error</h6>
+                        </div>
+                        <div class="checkbox">
+                            <label>
+                                @Html.CheckBoxFor(model => model.Product.Status, new { name = "status" })Active
+                            </label>
+                        </div>
+                        <div class="checkbox">
+                            <label>
+                                @Html.CheckBoxFor(model => model.Product.Special, new { name = "special" })Special
+                            </label>
+                        </div>
+                    </div>
+                    <!-- /.box-body -->
+                    <div class="box-footer">
+                        <button type="submit" class="btn btn-primary">Submit</button>
+                    </div>
+                </form>
+            </div>
+            <!-- /.box -->
+        </div>
+        <!--/.col (left) -->
+
+    </div>
+    <!-- /.row -->
+</section>

@@ -1,0 +1,46 @@
+﻿
+@{
+    ViewBag.Title = "Update Brand";
+    Layout = "~/Areas/Admin/Views/Shared/_LayoutPageAdmin.cshtml";
+}
+@model angularjs2shoppingcart.Models.Brand
+<section class="content">
+    <div class="row">
+        <!-- left column -->
+        <div class="col-md-8">
+            <!-- general form elements -->
+            <div class="box box-primary">
+                <div class="box-header with-border">
+                    <h3 class="box-title">Update Brand</h3>
+                </div>
+                <!-- /.box-header -->
+                <!-- form start -->
+                <form role="form" action="@Url.Action("Edit","Brand")" method="post">
+                    <div class="box-body">
+                        <div class="form-group">
+                            <label for="exampleInputEmail1">Name</label>
+                            @Html.TextBoxFor(model => model.Name, new { @class = "form-control", id = "exampleInputEmail1", name = "Name" })
+                            <h6 class="error" style="color: red;">@Html.ValidationMessageFor(model => model.Name)</h6>
+                        </div>
+                        
+                        <div class="checkbox">
+                            <label>
+                                @Html.CheckBoxFor(model => model.Status, new { name = "status" })Active
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <!-- /.box-body -->
+                    <div class="box-footer">
+                        @Html.HiddenFor(model => model.Id)
+                        <button type="submit" class="btn btn-primary">Submit</button>
+                    </div>
+                </form>
+            </div>
+            <!-- /.box -->
+        </div>
+        <!--/.col (left) -->
+
+    </div>
+    <!-- /.row -->
+</section>

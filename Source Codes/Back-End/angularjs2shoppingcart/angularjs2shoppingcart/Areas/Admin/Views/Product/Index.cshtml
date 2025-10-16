@@ -1,0 +1,88 @@
+﻿@{
+    ViewBag.Title = "List Product";
+    Layout = "~/Areas/Admin/Views/Shared/_LayoutPageAdmin.cshtml";
+}
+
+<section class="content">
+    <div class="row">
+        <div class="col-xs-12">
+            <div class="box">
+                <div class="box-header">
+                    <h3 class="box-title"> List Product</h3>
+                </div>
+                <!-- /.box-header -->
+               
+                <h6 class="error" style="color: red;"></h6>
+                <div class="box-body">
+                    <div id="example1_wrapper"
+                         class="dataTables_wrapper form-inline dt-bootstrap">
+                        <div class="row">
+                            <div class="col-sm-12">
+                                <table id="example1"
+                                       class="table table-bordered table-striped dataTable"
+                                       role="grid" aria-describedby="example1_info">
+                                    <thead>
+                                        <tr role="row">
+                                            <th class="sorting_asc" tabindex="0" aria-controls="example1"
+                                                rowspan="1" colspan="1" aria-sort="ascending"
+                                                aria-label="Rendering engine: activate to sort column descending"
+                                                style="width: 181px;">ID</th>
+                                            <th class="sorting_asc" tabindex="0" aria-controls="example1"
+                                                rowspan="1" colspan="1" aria-sort="ascending"
+                                                aria-label="Rendering engine: activate to sort column descending"
+                                                style="width: 181px;">Product</th>
+                                            <th class="sorting" tabindex="0" aria-controls="example1"
+                                                rowspan="1" colspan="1"
+                                                aria-label="Browser: activate to sort column ascending"
+                                                style="width: 224px;">Photo</th>
+                                            <th class="sorting" tabindex="0" aria-controls="example1"
+                                                rowspan="1" colspan="1"
+                                                aria-label="Browser: activate to sort column ascending"
+                                                style="width: 224px;">Public Date</th>
+                                            <th class="sorting" tabindex="0" aria-controls="example1"
+                                                rowspan="1" colspan="1"
+                                                aria-label="Browser: activate to sort column ascending"
+                                                style="width: 224px;">Category</th>
+                                            <th class="sorting" tabindex="0" aria-controls="example1"
+                                                rowspan="1" colspan="1"
+                                                aria-label="Platform(s): activate to sort column ascending"
+                                                style="width: 197px;">Status</th>
+                                            <th class="sorting" tabindex="0" aria-controls="example1"
+                                                rowspan="1" colspan="1"
+                                                aria-label="Platform(s): activate to sort column ascending"
+                                                style="width: 197px;">Special</th>
+                                            <th class="sorting" tabindex="0" aria-controls="example1"
+                                                rowspan="1" colspan="1"
+                                                aria-label="Browser: activate to sort column ascending"
+                                                style="width: 350px;">Action</th>
+
+
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                    @foreach(var product in ViewBag.products)
+                                    {
+                                        <tr role="row" class="even">
+                                            <td class="sorting_1">@product.Id</td>
+                                            <td>@product.Name</td>
+                                            <td> <img src="@Url.Content("~/Content/admin/image/")@product.Photo" width="50px" /></td>
+                                            <td>@String.Format("{0:dd/MM/yyyy}", product.PublishDate)</td>
+                                            <td><strong>@product.Category.Name</strong></td>
+                                            <td><a href="@Url.Action("Active", "Product", new { id = @product.Id })">@(product.Status ? "Active" : "Deactive")</a></td>
+                                            <td><a href="@Url.Action("Special", "Product", new { id = @product.Id })">@(product.Special ? "Special" : "None")</a></td>
+                                            <td>
+                                                <a href="@Url.Action("Edit","Product", new { @id = @product.Id})">Update</a> |
+                                                <a href="@Url.Action("Delete","Product", new { @id = @product.Id})" onclick="return confirm('Are you sure?')">Delete</a>
+                                            </td>
+                                        </tr>
+                                    }
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

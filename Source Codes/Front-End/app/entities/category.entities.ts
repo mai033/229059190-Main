@@ -1,0 +1,8 @@
+﻿export class Category {
+
+	id: string;
+	name: string;
+	status: boolean;
+	subcategories: any;
+
+}

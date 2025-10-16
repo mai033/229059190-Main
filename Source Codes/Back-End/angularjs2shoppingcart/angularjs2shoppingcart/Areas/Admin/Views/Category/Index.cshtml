@@ -1,0 +1,82 @@
+﻿@{
+    ViewBag.Title = "List Category";
+    Layout = "~/Areas/Admin/Views/Shared/_LayoutPageAdmin.cshtml";
+}
+
+<section class="content">
+    <div class="row">
+        <div class="col-xs-12">
+            <div class="box">
+                <div class="box-header">
+                    <h3 class="box-title">List Category </h3>
+                </div>
+                <!-- /.box-header -->
+              
+                <h4 class="error" style="color: red;">@ViewBag.Error</h4>
+                <div class="box-body">
+                    <div id="example1_wrapper">
+                        <div class="row">
+                            <div class="col-sm-12">
+                                <table id="example1"
+                                       class="table table-bordered table-striped dataTable"
+                                       role="grid" aria-describedby="example1_info">
+                                    <thead>
+                                        <tr role="row">
+                                            <th  tabindex="0" aria-controls="example1"
+                                                rowspan="1" colspan="1" aria-sort="ascending"
+                                                aria-label="Rendering engine: activate to sort column descending"
+                                                style="width: 181px;">Name</th>
+                                            <th tabindex="0" aria-controls="example1"
+                                                rowspan="1" colspan="1" aria-sort="ascending"
+                                                aria-label="Rendering engine: activate to sort column descending"
+                                                style="width: 181px;">Parent</th>
+                                            <th class="sorting" tabindex="0" aria-controls="example1"
+                                                rowspan="1" colspan="1"
+                                                aria-label="Platform(s): activate to sort column ascending"
+                                                style="width: 197px;">Status</th>            
+                                            <th class="sorting" tabindex="0" aria-controls="example1"
+                                                rowspan="1" colspan="1"
+                                                aria-label="Engine version: activate to sort column ascending"
+                                                style="width: 154px;">Action</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                       @foreach (var cate in ViewBag.categories)
+                                       { 
+                                            <tr role="row" class="even">
+                                                <td><h3>@cate.Name</h3></td>
+                                                <td><h3>Root</h3></td>
+                                                <td><a href="@Url.Action("Active", "Category", new { @id = cate.Id })">@(cate.Status ? "Active" : "Deactive")</a></td>
+                                                <td>
+                                                    <a href="@Url.Action("Edit", "Category", new { @id = cate.Id })">Update</a> |
+                                                    <a href="@Url.Action("Delete", "Category", new { @id = cate.Id })" onclick="return confirm('Are you sure?')">Delete</a>
+                                                </td>
+                                            </tr>
+                                            foreach (var subcate in cate.Categories1)
+                                            {
+                                            <tr role="row" class="even">
+                                                <td>@subcate.Name</td>
+                                                <td>@subcate.Category1.Name</td>
+                                                <td><a href="@Url.Action("Active", "Category", new { @id = subcate.Id })">@(subcate.Status ? "Active" : "Deactive")</a></td>
+                                                <td>
+                                                    <a href="@Url.Action("Edit", "Category", new { @id = subcate.Id })">Update</a> |
+                                                    <a href="@Url.Action("ProductbyCate", "Product", new { @id = subcate.Id })">Product</a> |
+                                                    <a href="@Url.Action("Delete", "Category", new { @id = subcate.Id })" onclick="return confirm('Are you sure?')">Delete</a>
+                                                </td>
+                                            </tr>
+                                            }
+                                        }
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- /.box-body -->
+            </div>
+            <!-- /.box -->
+        </div>
+        <!-- /.col -->
+    </div>
+    <!-- /.row -->
+</section>

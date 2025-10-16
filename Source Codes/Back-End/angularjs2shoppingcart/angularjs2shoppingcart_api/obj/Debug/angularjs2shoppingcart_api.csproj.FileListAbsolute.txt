@@ -1,0 +1,107 @@
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\angularjs2shoppingcart_api.dll.config
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\angularjs2shoppingcart_api.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\angularjs2shoppingcart_api.pdb
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\Antlr3.Runtime.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\EntityFramework.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\Microsoft.Web.Infrastructure.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\Newtonsoft.Json.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Net.Http.Formatting.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.Helpers.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.Http.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.Http.WebHost.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.Mvc.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.Optimization.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.Razor.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.WebPages.Deployment.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.WebPages.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.WebPages.Razor.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\WebGrease.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\EntityFramework.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\Newtonsoft.Json.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Net.Http.Formatting.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.Helpers.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.Http.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.Http.WebHost.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.Mvc.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.Optimization.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.Razor.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.WebPages.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.WebPages.Deployment.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.WebPages.Razor.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\Antlr3.Runtime.pdb
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\obj\Debug\angularjs2shoppingcart_api.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\obj\Debug\angularjs2shoppingcart_api.pdb
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\BCrypt.Net.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\BCrypt.Net.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\obj\Debug\angularjs2shoppingcart_api.csprojResolveAssemblyReference.cache
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\angularjs2shoppingcart_api.dll.config
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\angularjs2shoppingcart_api.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\angularjs2shoppingcart_api.pdb
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\Antlr3.Runtime.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\BCrypt.Net.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\EntityFramework.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\Newtonsoft.Json.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Net.Http.Formatting.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.Helpers.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.Http.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.Http.WebHost.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.Mvc.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.Optimization.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.Razor.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.WebPages.Deployment.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.WebPages.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.WebPages.Razor.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\WebGrease.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\BCrypt.Net.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\EntityFramework.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\Newtonsoft.Json.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Net.Http.Formatting.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.Helpers.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.Http.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.Http.WebHost.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.Mvc.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.Optimization.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.Razor.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.WebPages.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.WebPages.Deployment.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.WebPages.Razor.xml
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\Antlr3.Runtime.pdb
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\obj\Debug\angularjs2shoppingcart_api.dll
+C:\Users\CaoThang's Mac\Documents\Visual Studio 2015\Projects\Angular 2 Shopping Cart\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\obj\Debug\angularjs2shoppingcart_api.pdb
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\obj\Debug\angularjs2shoppingcart_api.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\angularjs2shoppingcart_api.dll.config
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\angularjs2shoppingcart_api.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\angularjs2shoppingcart_api.pdb
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\Antlr3.Runtime.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\BCrypt.Net.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\EntityFramework.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\Microsoft.Web.Infrastructure.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\Newtonsoft.Json.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Net.Http.Formatting.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.Helpers.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.Http.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.Http.WebHost.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.Mvc.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.Optimization.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.Razor.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.WebPages.Deployment.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.WebPages.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.WebPages.Razor.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\WebGrease.dll
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\BCrypt.Net.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\EntityFramework.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\Newtonsoft.Json.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Net.Http.Formatting.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.Helpers.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.Http.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.Http.WebHost.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.Mvc.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.Optimization.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.Razor.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.WebPages.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.WebPages.Deployment.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\System.Web.WebPages.Razor.xml
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\bin\Antlr3.Runtime.pdb
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\obj\Debug\angularjs2shoppingcart_api.pdb
+D:\OctopusCodes\Projects\NET\Angular 2 Shopping Cart\Submit\Sources Codes\Back-End\angularjs2shoppingcart\angularjs2shoppingcart_api\obj\Debug\angularjs2shoppingcart_api.csprojResolveAssemblyReference.cache
